@@ -3,6 +3,7 @@
 * https://cucumber.io/docs/cucumber/cucumber-expressions/
 * https://github.com/TheBrainFamily/cypress-cucumber-preprocessor
 * https://cucumber.io/
+* https://www.itdo.com/blog/ejemplos-bdd-behavior-driven-development-con-gherkin/
 
 ***
 
